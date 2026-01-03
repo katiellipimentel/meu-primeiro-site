@@ -1,0 +1,54 @@
+body {
+    /* Mude o 'background-color' para a cor que você quiser! */
+    background-color: #efd5f5; /* Um cinza escuro moderno */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.cartao {
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.3);
+    text-align: center;
+    max-width: 300px;
+}
+
+/* Estilo para deixar a foto redonda */
+.foto-perfil {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%; /* Faz o círculo */
+    border: 3px solid #e3a1f0; /* Borda colorida ao redor da foto */
+    margin-bottom: 15px;
+}
+
+h1 {
+    color: #333;
+    font-size: 1.5rem;
+}
+
+p {
+    color: #666;
+}
+
+button {
+    /* Escolha sua cor favorita aqui (ex: #ff4757 para vermelho) */
+    background-color: #eecbf5; 
+    color: #282c34;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s; /* Faz a cor mudar suavemente */
+}
+
+button:hover {
+    background-color: #e3a1f0;
+    transform: scale(1.05); /* Faz o botão crescer um pouquinho */
+}
